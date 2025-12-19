@@ -3,6 +3,7 @@ import Footer from "./components/Footer";
 import Header from "./components/Header";
 import Home from "./components/Home";
 import Products from "./components/Products";
+import Talks from "./components/Talks";
 
 function App() {
   return (
@@ -15,6 +16,7 @@ function App() {
         <Home />
         <About />
         <Products />
+        <Talks />
         <Footer />
       </div>
     </div>
