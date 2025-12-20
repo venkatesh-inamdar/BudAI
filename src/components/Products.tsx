@@ -32,7 +32,7 @@ const Products = () => {
                   alt="Service Image"
                   className="w-full h-full object-cover"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent flex items-end p-4">
+                <div className="absolute inset-0 flex items-end p-4">
                   <div className="w-full flex justify-between items-center gap-2">
                     <h2 className="text-white text-sm font-bold drop-shadow-lg">
                       {service}
@@ -46,12 +46,20 @@ const Products = () => {
               </div>
             ))}
           </div>
+          <div className="flex flex-col sm:flex-row gap-6 w-full sm:w-auto mt-10">
+            <button className="bg-orange-500 text-sm lg:text-base px-4 lg:px-6 py-2 lg:py-3 text-white rounded-2xl hover:bg-orange-600 transition-colors whitespace-nowrap">
+              Explore AI-powered services
+            </button>
+            <button className="bg-black text-white border border-orange-500 text-sm lg:text-base px-4 lg:px-6 py-2 lg:py-3 rounded-2xl hover:bg-gray-900 transition-colors whitespace-nowrap">
+              Book a Free Consultation
+            </button>
+          </div>
         </div>
         <div>
           <img
             src={seedling}
             alt="Seedling"
-            width={570}
+            width={650}
             className="rounded-lg hover:scale-105 transition-all duration-300 mt-10 md:mt-0"
           />
         </div>

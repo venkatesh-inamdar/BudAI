@@ -48,7 +48,7 @@ const About = () => {
           <h1 className="font-semibold text-3xl md:text-4xl mb-3">
             Turning creatives <span className="text-orange-500">i</span>nto
           </h1>
-          <h3 className="text-xl md:text-2xl text-gray-800 mx-5 leading-0 italic">
+          <h3 className="text-xl md:text-2xl text-gray-800 mx-5 italic">
             immersive experiences through AI
           </h3>
         </div>

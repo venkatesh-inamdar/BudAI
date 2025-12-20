@@ -1,4 +1,5 @@
 import About from "./components/About";
+import BudAIWorld from "./components/BudAIWorld";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
 import Home from "./components/Home";
@@ -16,6 +17,7 @@ function App() {
         <Home />
         <About />
         <Products />
+        <BudAIWorld />
         <Talks />
         <Footer />
       </div>
